@@ -1,0 +1,16 @@
+{
+  "web_host": "0.0.0.0",
+  "web_port": 8080,
+  "scan_interval_seconds": 15,
+  "broker_type": "simulated",
+  "ib_host": "127.0.0.1",
+  "ib_port": 7497,
+  "ib_client_id": 1,
+  "default_quantity": 1,
+  "account_cash": 100000.0,
+  "watchlist": [
+    "NVDA",
+    "MSFT",
+    "GOOGL"
+  ]
+}
